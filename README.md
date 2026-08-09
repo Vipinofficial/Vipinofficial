@@ -1,32 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Vipin+Kumar+Soni;Machine+Learning+Engineer+%7C+AI+Trainer;MERN+Full-Stack+Developer;Founder+%40+DevFrogs+%7C+Trainer+%40+TeachToTech;Building+Agentic+AI+Tools+%26+Products" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B33&height=140&section=header&text=Vipin%20Kumar%20Soni&fontSize=34&fontColor=E8E8F0&fontAlign=50&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%C2%B7%20Technical%20Trainer%20%C2%B7%20MERN%20Full-Stack%20Developer&descAlign=50&descAlignY=62&descSize=15&descColor=8A8FBF" width="100%"/>
 
-### 🤖 Machine Learning Engineer · Technical Trainer (DSA/Python) · MERN Full-Stack Developer
-**Building agentic AI products at [DevFrogs](https://devfrogs.com) · Training engineers at TeachToTech · Delhi, India**
+<sub>📍 Delhi, India &nbsp;·&nbsp; 🐸 Founder, <a href="https://devfrogs.com">DevFrogs</a> &nbsp;·&nbsp; 🎓 Trainer, TeachToTech &nbsp;·&nbsp; 📄 Author, PestReKNet-X</sub>
 
-<a href="https://vipin-developer-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-vipin--developer--portfolio.vercel.app-6C63FF?style=for-the-badge&logoColor=white"/>
-</a>
-<a href="mailto:vipinkumarsoni24@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/vipinkumarsoniofficial">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/vipinkumarsoni">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="https://kaggle.com/vipin068">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-<a href="https://github.com/vipinofficial">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br><br>
 
-<img src="https://komarev.com/ghpvc/?username=vipinofficial&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Open_to-ML_Engineer_Roles-success?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Remote-Preferred-blue?style=for-the-badge"/>
+<a href="https://vipin-developer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=flat-square&logoColor=white"/></a>
+<a href="mailto:vipinkumarsoni24@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/vipinkumarsoniofficial"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/vipinofficial"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://leetcode.com/vipinkumarsoni"><img src="https://img.shields.io/badge/LeetCode-30363D?style=flat-square&logo=leetcode&logoColor=white"/></a>
+<a href="https://kaggle.com/vipin068"><img src="https://img.shields.io/badge/Kaggle-30363D?style=flat-square&logo=kaggle&logoColor=white"/></a>
+
+<sub><img src="https://komarev.com/ghpvc/?username=vipinofficial&label=Profile+Views&color=30363D&style=flat-square" alt="Profile views"/> &nbsp; <img src="https://img.shields.io/badge/Status-Open_to_ML_Engineer_roles-2ea44f?style=flat-square"/></sub>
 
 </div>
 
