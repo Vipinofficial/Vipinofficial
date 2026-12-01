@@ -6,9 +6,17 @@ Everything here goes into your profile repo: **`vipinofficial/vipinofficial`**.
 vipinofficial/
 ├─ README.md
 ├─ assets/
-│  ├─ hero-dark.svg          # banner, dark theme
-│  ├─ hero-light.svg         # banner, light theme
-│  └─ devfrogs-3d.gif        # low-poly frog loop (283 KB)
+│  ├─ hero-{dark,light}.svg              # banner
+│  ├─ metrics-{dark,light}.svg           # impact strip
+│  ├─ journey-{dark,light}.svg           # career timeline
+│  ├─ stack-{dark,light}.svg             # isometric stack map
+│  ├─ card-pest-{dark,light}.svg         # ─┐
+│  ├─ card-devfrogs-{dark,light}.svg     #  │
+│  ├─ card-supportbot-{dark,light}.svg   #  ├ project cards
+│  ├─ card-browseragent-{dark,light}.svg #  │
+│  ├─ card-ocr-{dark,light}.svg          #  │
+│  ├─ card-facematch-{dark,light}.svg    # ─┘
+│  └─ devfrogs-3d.gif                    # low-poly frog loop (283 KB)
 ├─ docs/
 │  └─ index.html             # interactive Three.js scene -> GitHub Pages
 └─ .github/workflows/
@@ -52,9 +60,9 @@ https://vipinofficial.github.io/
 That is the URL the frog GIF links to in the README. Give it a minute or two after
 the first save.
 
-## 4. Editing the banner later
+## 4. Editing the graphics later
 
-`assets/hero-*.svg` is plain SVG — open it in any text editor.
+Every `assets/*.svg` is plain SVG — open any of them in a text editor.
 
 - **Colours** — `#7C6CFF` (violet) and `#2DD4A7` (mint) are the only two accents; the block
   faces are generated from a gradient between them.
@@ -72,3 +80,17 @@ GitHub's Markdown renderer strips `<script>`, `<style>`, `<canvas>` and `<iframe
 are loaded as images, which blocks JavaScript inside them too. CSS keyframes and SMIL *inside*
 an SVG still run, which is what the banner uses. Anything genuinely interactive has to live
 off-README — hence `docs/index.html` on Pages.
+
+
+## 5. Repo hygiene — the thing that actually limits this page
+
+Of your public repos, most have **no description and no README**. The profile page can send
+people to `Youtube_transcript_RAG` or `codestream-ai`, but when they land there's nothing to read,
+and a visitor who clicks through to an empty repo trusts the profile less than one who never clicked.
+
+Highest-value hour you could spend: add a one-line GitHub description and a 10-line README
+(what it does, how to run it, one screenshot) to the six repos linked from the cards. The cards are
+doing the selling; the repos have to close.
+
+Two repos — `n8n` and `GaitSet-VK` — carry upstream project descriptions, so they read as clones
+rather than your work. They aren't linked from the README, and I'd leave them that way.
