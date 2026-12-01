@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="Impact metrics: 120+ students trained, 94% model accuracy, published in Royal Society Open Science" font-family="Inter, 'Segoe UI', ui-sans-serif, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif"><defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7C6CFF"/><stop offset="1" stop-color="#2DD4A7"/>
+  </linearGradient>
+  <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#7C6CFF" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#7C6CFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gl2" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#2DD4A7" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#2DD4A7" stop-opacity="0"/>
+  </radialGradient>
+  
+  <style>
+    .fl { animation: fl 6s ease-in-out infinite alternate }
+    .pu { animation: pu 3.2s ease-in-out infinite alternate }
+    .dash { stroke-dasharray: 4 5; animation: dash 2.4s linear infinite }
+    @keyframes fl { from { transform: translateY(0) } to { transform: translateY(-5px) } }
+    @keyframes pu { from { opacity:.35 } to { opacity:1 } }
+    @keyframes dash { to { stroke-dashoffset: -18 } }
+    @media (prefers-reduced-motion: reduce) { .fl,.pu,.dash { animation:none } }
+  </style>
+</defs><rect width="1200" height="128" rx="14" fill="#131926" stroke="#283149"/><ellipse cx="170" cy="64" rx="300" ry="110" fill="url(#gl)"/><ellipse cx="1050" cy="70" rx="260" ry="100" fill="url(#gl2)"/><text x="120.0" y="58" font-size="34" font-weight="800" fill="#7C6CFF" letter-spacing="-0.5" text-anchor="middle">120+</text><text x="120.0" y="84" font-size="11.5" font-weight="600" fill="#AEB6D4" letter-spacing="0.3" text-anchor="middle">students trained</text><text x="120.0" y="101" font-size="10.5" font-weight="500" fill="#737CA0" letter-spacing="0.3" text-anchor="middle">across 2 batches</text><text x="360.0" y="58" font-size="34" font-weight="800" fill="#2DD4A7" letter-spacing="-0.5" text-anchor="middle">94%</text><text x="360.0" y="84" font-size="11.5" font-weight="600" fill="#AEB6D4" letter-spacing="0.3" text-anchor="middle">detection accuracy</text><text x="360.0" y="101" font-size="10.5" font-weight="500" fill="#737CA0" letter-spacing="0.3" text-anchor="middle">PestReKNet-X</text><line x1="240.0" y1="34" x2="240.0" y2="94" stroke="#232B40"/><text x="600.0" y="58" font-size="34" font-weight="800" fill="#7C6CFF" letter-spacing="-0.5" text-anchor="middle">70%</text><text x="600.0" y="84" font-size="11.5" font-weight="600" fill="#AEB6D4" letter-spacing="0.3" text-anchor="middle">manual steps removed</text><text x="600.0" y="101" font-size="10.5" font-weight="500" fill="#737CA0" letter-spacing="0.3" text-anchor="middle">Prodigal AI</text><line x1="480.0" y1="34" x2="480.0" y2="94" stroke="#232B40"/><text x="840.0" y="58" font-size="25" font-weight="800" fill="#2DD4A7" letter-spacing="-0.5" text-anchor="middle">8s→4.8s</text><text x="840.0" y="84" font-size="11.5" font-weight="600" fill="#AEB6D4" letter-spacing="0.3" text-anchor="middle">chatbot load time</text><text x="840.0" y="101" font-size="10.5" font-weight="500" fill="#737CA0" letter-spacing="0.3" text-anchor="middle">IBM</text><line x1="720.0" y1="34" x2="720.0" y2="94" stroke="#232B40"/><text x="1080.0" y="58" font-size="34" font-weight="800" fill="#F5B056" letter-spacing="-0.5" text-anchor="middle">RSOS</text><text x="1080.0" y="84" font-size="11.5" font-weight="600" fill="#AEB6D4" letter-spacing="0.3" text-anchor="middle">peer-reviewed paper</text><text x="1080.0" y="101" font-size="10.5" font-weight="500" fill="#737CA0" letter-spacing="0.3" text-anchor="middle">Royal Society</text><line x1="960.0" y1="34" x2="960.0" y2="94" stroke="#232B40"/><rect x="0" y="125" width="1200" height="3" fill="url(#acc)" opacity=".55"/></svg>
