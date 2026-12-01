@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Vipin Kumar Soni — 3D Profile</title>
+<meta name="description" content="Interactive 3D scene for Vipin Kumar Soni — Machine Learning Engineer, Technical Trainer, MERN Full-Stack Developer."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --violet:#7C6CFF; --mint:#2DD4A7; --ink:#F2F4FC; --muted:#99A2C2; --bg:#0B0E14; }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);
+    font-family:Inter,'Segoe UI',ui-sans-serif,system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    overflow:hidden;-webkit-font-smoothing:antialiased}
+  #scene{position:fixed;inset:0}
+  .ui{position:fixed;pointer-events:none;z-index:2}
+  .tl{top:clamp(20px,4vw,44px);left:clamp(20px,4vw,48px);max-width:min(90vw,520px)}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;
+    background:rgba(20,26,40,.72);border:1px solid #2B3348;font-size:11.5px;font-weight:600;
+    letter-spacing:1.3px;color:#CBD3EE;backdrop-filter:blur(8px)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint)}
+  h1{margin:16px 0 0;font-size:clamp(30px,5.4vw,58px);font-weight:800;letter-spacing:-1.3px;line-height:1.02}
+  .rule{width:92px;height:4px;border-radius:2px;margin:14px 0 14px;
+    background:linear-gradient(90deg,var(--violet),var(--mint))}
+  .role{font-size:clamp(14px,1.8vw,18px);font-weight:600;color:#C3CAE6;margin:0}
+  .role span{color:var(--muted);font-weight:500}
+  .meta{margin:10px 0 0;font-size:12px;letter-spacing:.5px;color:#737CA0;font-weight:500}
+  .links{position:fixed;top:clamp(20px,4vw,44px);right:clamp(20px,4vw,48px);display:flex;gap:8px;
+    flex-wrap:wrap;justify-content:flex-end;z-index:3}
+  .links a{pointer-events:auto;text-decoration:none;font-size:12.5px;font-weight:600;color:#CBD3EE;
+    padding:8px 14px;border-radius:9px;background:rgba(20,26,40,.72);border:1px solid #2B3348;
+    backdrop-filter:blur(8px);transition:.18s}
+  .links a:hover{color:#fff;border-color:var(--violet);transform:translateY(-1px)}
+  .hint{bottom:clamp(18px,3vw,32px);left:50%;transform:translateX(-50%);font-size:11.5px;
+    letter-spacing:1.1px;color:#5E678C;font-weight:500;text-align:center;white-space:nowrap}
+  .load{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:9;
+    font-size:12px;letter-spacing:2px;color:#5E678C;transition:opacity .5s}
+  @media(max-width:640px){ .links{top:auto;bottom:58px;left:clamp(20px,4vw,48px);right:auto;justify-content:flex-start} }
+</style>
+</head>
+<body>
+<div id="scene"></div>
+<div class="load" id="load">LOADING SCENE</div>
+
+<div class="ui tl">
+  <div class="pill"><span class="dot"></span>OPEN TO ML ENGINEER ROLES</div>
+  <h1>Vipin Kumar Soni</h1>
+  <div class="rule"></div>
+  <p class="role">Machine Learning Engineer<br><span>Technical Trainer &middot; MERN Full-Stack Developer</span></p>
+  <p class="meta">DELHI, INDIA &nbsp;&middot;&nbsp; B.TECH AI &amp; ML, USAR</p>
+</div>
+
+<nav class="links">
+  <a href="https://vipin-developer-portfolio.vercel.app/">Portfolio</a>
+  <a href="https://github.com/vipinofficial">GitHub</a>
+  <a href="https://linkedin.com/in/vipinkumarsoniofficial">LinkedIn</a>
+  <a href="https://royalsocietypublishing.org/rsos/article/12/12/250336/364058/PestReKNet-X-integrating-explainable-artificial">Paper</a>
+</nav>
+
+<div class="ui hint">DRAG TO ROTATE &nbsp;&middot;&nbsp; SCROLL TO ZOOM</div>
+
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const VIOLET = new THREE.Color('#7C6CFF');
+const MINT   = new THREE.Color('#2DD4A7');
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.getElementById('scene').appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#0B0E14');
+scene.fog = new THREE.FogExp2('#0B0E14', 0.026);
+
+const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.1, 220);
+camera.position.set(11, 8.5, 13);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.06;
+controls.enablePan = false;
+controls.minDistance = 8;
+controls.maxDistance = 30;
+controls.maxPolarAngle = 1.43;
+controls.autoRotate = !REDUCED;
+controls.autoRotateSpeed = 0.75;
+controls.target.set(0, 2.2, 0);
+
+/* ---------- lighting ---------- */
+scene.add(new THREE.HemisphereLight('#9FB4FF', '#0A0D14', 0.55));
+const key = new THREE.DirectionalLight('#FFFFFF', 1.5);
+key.position.set(-7, 12, 9);
+scene.add(key);
+const p1 = new THREE.PointLight(VIOLET, 60, 40); p1.position.set(-8, 5, -6); scene.add(p1);
+const p2 = new THREE.PointLight(MINT,   45, 38); p2.position.set(9, 4, 7);   scene.add(p2);
+
+/* ---------- ground ---------- */
+const grid = new THREE.GridHelper(60, 48, 0x7C6CFF, 0x2A3350);
+grid.material.transparent = true; grid.material.opacity = 0.17;
+grid.position.y = -0.02;
+scene.add(grid);
+
+/* ---------- extruded block city (same heightmap as the README hero) ---------- */
+const HEIGHTS = [
+  [0.5, 1.1, 0.7, 1.5, 0.45],
+  [1.3, 2.9, 3.8, 1.1, 1.8],
+  [0.8, 4.0, 4.9, 3.3, 0.95],
+  [2.0, 1.4, 2.7, 4.1, 1.5],
+  [0.6, 2.2, 0.9, 1.6, 0.7],
+];
+const CELL = 1.9, GAP = 0.26;
+const blocks = [];
+const hmax = 4.9;
+for (let y = 0; y < 5; y++) for (let x = 0; x < 5; x++) {
+  const h = HEIGHTS[y][x];
+  const t = Math.pow(h / hmax, 0.85);
+  const col = VIOLET.clone().lerp(MINT, t);
+  const mat = new THREE.MeshStandardMaterial({
+    color: col, roughness: 0.42, metalness: 0.22,
+    emissive: col.clone().multiplyScalar(0.14)
+  });
+  const m = new THREE.Mesh(new THREE.BoxGeometry(CELL - GAP, h, CELL - GAP), mat);
+  m.position.set((x - 2) * CELL, h / 2, (y - 2) * CELL);
+  m.userData.base = h / 2;
+  m.userData.phase = x * 0.9 + y * 1.3;
+  blocks.push(m); scene.add(m);
+}
+
+/* ---------- floating node graph ---------- */
+const NODE_POS = [[0,8.4,0],[-2.6,7.4,-1.4],[2.9,7.1,-1.9],[3.1,8.9,2.0],[-2.9,9.1,1.7],[0.3,10.4,-0.4]];
+const EDGES = [[0,1],[0,2],[0,3],[0,4],[1,5],[2,5],[3,2],[4,1]];
+const nodes = [];
+const nodeGeo = new THREE.IcosahedronGeometry(0.17, 1);
+NODE_POS.forEach((p, i) => {
+  const m = new THREE.Mesh(nodeGeo, new THREE.MeshStandardMaterial({
+    color: '#EAF6FF', emissive: '#9FE8FF', emissiveIntensity: 1.6, roughness: 0.3 }));
+  m.position.set(...p); m.userData.phase = i * 0.8;
+  nodes.push(m); scene.add(m);
+});
+const linePts = [];
+EDGES.forEach(([a, b]) => { linePts.push(new THREE.Vector3(...NODE_POS[a]), new THREE.Vector3(...NODE_POS[b])); });
+scene.add(new THREE.LineSegments(
+  new THREE.BufferGeometry().setFromPoints(linePts),
+  new THREE.LineBasicMaterial({ color: '#9FE8FF', transparent: true, opacity: 0.32 })));
+
+/* ---------- low-poly frog (the DevFrogs mascot) ---------- */
+const frog = new THREE.Group();
+const ico = (r, d) => new THREE.IcosahedronGeometry(r, d);
+const skin  = new THREE.MeshStandardMaterial({ color: '#3ABE78', flatShading: true, roughness: 0.55, metalness: 0.08 });
+const skin2 = new THREE.MeshStandardMaterial({ color: '#60E29B', flatShading: true, roughness: 0.55, metalness: 0.08 });
+const white = new THREE.MeshStandardMaterial({ color: '#EEF8F2', flatShading: true, roughness: 0.35 });
+const dark  = new THREE.MeshStandardMaterial({ color: '#121A20', flatShading: true, roughness: 0.25, metalness: 0.5 });
+
+const head = new THREE.Mesh(ico(1, 1), skin);
+head.scale.set(1.18, 0.96, 1.02); frog.add(head);
+[-1, 1].forEach(s => {
+  const mound = new THREE.Mesh(ico(0.5, 1), skin2);  mound.position.set(s * 0.58, 0.80, 0.26); frog.add(mound);
+  const ball  = new THREE.Mesh(ico(0.355, 1), white); ball.position.set(s * 0.60, 0.90, 0.50); frog.add(ball);
+  const pupil = new THREE.Mesh(ico(0.18, 1), dark);   pupil.position.set(s * 0.62, 0.92, 0.78);
+  pupil.scale.set(1, 1.14, 1); frog.add(pupil);
+  const nose  = new THREE.Mesh(ico(0.07, 0), dark);   nose.position.set(s * 0.17, 0.06, 1.03); frog.add(nose);
+});
+const mouth = new THREE.Mesh(ico(1, 1), dark);
+mouth.scale.set(0.62, 0.055, 0.14); mouth.position.set(0, -0.40, 0.92); frog.add(mouth);
+
+frog.scale.setScalar(1.45);
+frog.position.set(0, 6.0, 0);
+scene.add(frog);
+
+/* ---------- loop ---------- */
+document.getElementById('load').style.opacity = '0';
+setTimeout(() => document.getElementById('load').remove(), 600);
+
+const clock = new THREE.Clock();
+function tick() {
+  const t = clock.getElapsedTime();
+  if (!REDUCED) {
+    blocks.forEach(b => { b.position.y = b.userData.base + Math.sin(t * 0.9 + b.userData.phase) * 0.14; });
+    nodes.forEach(n => { n.material.emissiveIntensity = 1.0 + Math.sin(t * 1.6 + n.userData.phase) * 0.7;
+                         n.position.y += Math.sin(t * 1.2 + n.userData.phase) * 0.0016; });
+    frog.rotation.y = Math.sin(t * 0.55) * 0.95;
+    frog.rotation.x = Math.cos(t * 0.55) * 0.07 - 0.05;
+    frog.position.y = 6.0 + Math.sin(t * 1.1) * 0.22;
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  requestAnimationFrame(tick);
+}
+tick();
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+</script>
+</body>
+</html>

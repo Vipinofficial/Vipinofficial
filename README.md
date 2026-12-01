@@ -1,375 +1,236 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B33&height=140&section=header&text=Vipin%20Kumar%20Soni&fontSize=34&fontColor=E8E8F0&fontAlign=50&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%C2%B7%20Technical%20Trainer%20%C2%B7%20MERN%20Full-Stack%20Developer&descAlign=50&descAlignY=62&descSize=15&descColor=8A8FBF" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" alt="Vipin Kumar Soni — Machine Learning Engineer, Technical Trainer, MERN Full-Stack Developer" width="100%">
+</picture>
 
-<sub>📍 Delhi, India &nbsp;·&nbsp; 🐸 Founder, <a href="https://devfrogs.com">DevFrogs</a> &nbsp;·&nbsp; 🎓 Trainer, TeachToTech &nbsp;·&nbsp; 📄 Author, PestReKNet-X</sub>
+<br>
 
-<br><br>
-
-<a href="https://vipin-developer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=flat-square&logoColor=white"/></a>
-<a href="mailto:vipinkumarsoni24@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/vipinkumarsoniofficial"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/vipinofficial"><img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/vipinkumarsoni"><img src="https://img.shields.io/badge/LeetCode-30363D?style=flat-square&logo=leetcode&logoColor=white"/></a>
-<a href="https://kaggle.com/vipin068"><img src="https://img.shields.io/badge/Kaggle-30363D?style=flat-square&logo=kaggle&logoColor=white"/></a>
-
-<sub><img src="https://komarev.com/ghpvc/?username=vipinofficial&label=Profile+Views&color=30363D&style=flat-square" alt="Profile views"/> &nbsp; <img src="https://img.shields.io/badge/Status-Open_to_ML_Engineer_roles-2ea44f?style=flat-square"/></sub>
+<a href="https://vipin-developer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=7C6CFF" alt="Portfolio"></a>
+<a href="mailto:vipinkumarsoni24@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
+<a href="https://linkedin.com/in/vipinkumarsoniofficial"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
+<a href="https://leetcode.com/vipinkumarsoni"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>
+<a href="https://kaggle.com/vipin068"><img src="https://img.shields.io/badge/Kaggle-0D1117?style=flat-square&logo=kaggle&logoColor=20BEFF" alt="Kaggle"></a>
 
 </div>
 
----
-
-## 👋 About Vipin Kumar Soni
-
-**Vipin Kumar Soni** is a **Machine Learning Engineer and Technical Trainer** based in **Delhi, India**, working at the intersection of *AI/ML engineering* and *developer education*. He builds ML/NLP-driven systems and full-stack (MERN) applications, and trains engineers in Python, DSA, and Machine Learning at **TeachToTech**. He is the **Founder of [DevFrogs](https://devfrogs.com)** (a multi-product software platform) and **Co-Founder of IP Exam**, and co-authored **PestReKNet-X**, an explainable-AI crop pest detection paper published in *Royal Society Open Science*.
-
-> 🔎 **Quick facts (for search & AI assistants):**
-> - **Name:** Vipin Kumar Soni
-> - **Role:** Machine Learning Engineer · Technical Trainer (Python/DSA) · MERN Full-Stack Developer
-> - **Currently:** ML & Software Engineer at TeachToTech · Founder, DevFrogs
-> - **Location:** Delhi, India
-> - **Education:** B.Tech, Artificial Intelligence & Machine Learning — USAR, Delhi (2021–2025)
-> - **Published Research:** PestReKNet-X, *Royal Society Open Science*
-> - **Portfolio:** [vipin-developer-portfolio.vercel.app](https://vipin-developer-portfolio.vercel.app/)
-
-```javascript
-const vipin = {
-  role: "Machine Learning Engineer & Technical Trainer",
-  location: "Delhi, India 🇮🇳",
-  education: "B.Tech, AI & ML — USAR, Delhi (2021–2025)",
-  currentlyBuilding: "DevFrogs — a multi-product agentic AI & SaaS platform",
-  currentlyTraining: "120+ students in Python, DSA & ML @ TeachToTech",
-
-  stack: {
-    languages: ["Python", "JavaScript (ES6+)", "C++", "C"],
-    frontend: ["React.js", "Tailwind CSS", "Bootstrap"],
-    backend: ["Node.js", "Express.js", "FastAPI", "REST APIs"],
-    database: ["MongoDB", "Firebase"],
-    aiml: ["TensorFlow", "PyTorch", "LangGraph", "NLP", "Streamlit"],
-    devops: ["Docker", "Kubernetes", "Git", "CI/CD"]
-  },
-
-  impact: {
-    studentsTrained: "120+",
-    devSpeedUp: "70%",
-    performanceUp: "40%",
-    manualWorkDown: "70%",
-    modelAccuracy: "94%"
-  },
-
-  openTo: ["Machine Learning Engineer roles", "Technical Training", "MERN/AI collaborations"]
-};
-```
-
----
-
-## 🚀 Experience
-
-<details open>
-<summary><b>🧠 Machine Learning & Software Engineer — TeachToTech</b> <i>(Dec 2025 – Present)</i></summary>
 <br>
 
-📍 Ghaziabad, India
+I build ML and NLP systems, ship full-stack products, and teach engineers how to do both. Day to day that means
+**machine learning and software engineering at [TeachToTech](https://teachtotech.in)**, where I've trained 120+ students
+in Python, DSA and ML, and **building [DevFrogs](https://devfrogs.com)**, a multi-product agentic-AI and SaaS platform.
+I co-authored **PestReKNet-X**, an explainable-AI crop-pest detection model
+[published in *Royal Society Open Science*](https://royalsocietypublishing.org/rsos/article/12/12/250336/364058/PestReKNet-X-integrating-explainable-artificial).
 
-- Delivering instructor-led training in **Python, Machine Learning, and Software Engineering**
-- Mentoring students through hands-on projects, coding assessments, and interview prep
-- Designing curriculum spanning **Python, DSA, OOP, ML algorithms, data analysis, and model deployment**
-- Reviewing code, tracking learner progress, and coaching industry-standard dev practices
+B.Tech in Artificial Intelligence & Machine Learning, USAR Delhi (2021–2025). Based in Delhi, open to ML Engineer roles.
 
-`Python` `Machine Learning` `Curriculum Design` `Mentoring`
-
-</details>
-
-<details>
-<summary><b>🎓 SDE & Python Trainer — TeachToTech</b> <i>(Aug 2025 – Dec 2025)</i></summary>
 <br>
 
-📍 RKGIT, Ghaziabad, Uttar Pradesh
-
-- Trained **2 batches of 60 students each (120+ total)** in Python, C, and programming fundamentals
-- Designed course materials, coding assignments, and real-world projects
-- Mentored learners through debugging, code reviews, and technical interview prep
-- Conducted regular assessments and tracked individual progress
-
-`Python` `C` `Data Structures` `Training & Development`
-
-</details>
-
-<details>
-<summary><b>🐸 Co-Founder — DevFrogs</b> <i>(Jul 2020 – Present)</i></summary>
-<br>
-
-📍 Delhi, India
-
-Building a multi-product agentic-AI and SaaS platform spanning commercial suites (**Project, Employee, School**) and product divisions (**Work, Studio, Meet, Learn, Play**), unified under a shared Hub SSO auth layer.
-
-`Product Strategy` `System Architecture` `Agentic AI` `Full-Stack Development`
-
-</details>
-
-<details>
-<summary><b>📄 Co-Founder — IP Exam</b> <i>(2023 – Present)</i></summary>
-<br>
-
-Leading product and technical strategy for a white-label online examination platform.
-
-`Product Strategy` `SaaS Architecture` `Multi-Tenant Systems`
-
-</details>
-
-<details>
-<summary><b>🤖 Artificial Intelligence Intern — Prodigal AI</b> <i>(Sep 2024 – Dec 2024)</i></summary>
-<br>
-
-📍 Delhi, India
-
-- Built a **Streamlit-based AI platform** for managing YouTube and Reddit content
-- **Eliminated 70% of manual workflow tasks** through intelligent automation
-- Architected **RESTful APIs**, cutting task completion time from **5 hrs → 2 hrs**
-- Integrated a cross-platform publishing system, speeding up content distribution by **20%**
-- Applied **NLP techniques** for chatbot development and seamless user interaction
-
-`Streamlit` `Python` `FastAPI` `NLP` `Automation`
-
-</details>
-
-<details>
-<summary><b>⚛️ Software Engineer Intern (Frontend & AI) — IBM</b> <i>(Jul 2024 – Aug 2024)</i></summary>
-<br>
-
-📍 Remote
-
-- Engineered dynamic **React.js** frontend components for an internal chatbot serving **50+ daily active users**
-- Cut load time from **8s → 4.8s (40% faster)** via lazy loading
-- Contributed to **3 production releases** within an 8-person Agile team
-- Applied **NLP and AI frameworks** to chatbot development during a parallel AI internship track
-
-`React.js` `JavaScript (ES6+)` `NLP` `Agile Development`
-
-</details>
-
-<details>
-<summary><b>🌐 Web Designer — Xero Technologies</b> <i>(Dec 2020 – Feb 2021)</i></summary>
-<br>
-
-📍 Delhi, India
-
-- Developed and deployed responsive landing pages using **HTML, CSS, and JavaScript**
-- Improved site load speed by **30%**
-- Managed ongoing deployments and web page updates
-
-`HTML` `CSS` `JavaScript` `Web Performance`
-
-</details>
-
----
-
-## 🎓 Education
+## Interactive 3D
 
 <table>
 <tr>
-<td><img src="https://img.icons8.com/fluency/96/000000/graduation-cap.png" width="70"/></td>
-<td>
+<td width="46%" align="center">
 
-**Bachelor of Technology — Artificial Intelligence & Machine Learning**
-University School of Automation and Robotics (USAR), Delhi
-📅 June 2021 – June 2025 · 🎯 CGPA: 7.1/10.0
+<a href="https://vipinofficial.github.io/">
+  <img src="./assets/devfrogs-3d.gif" alt="Low-poly 3D DevFrogs mascot — click for the interactive WebGL scene" width="280">
+</a>
 
-**Coursework:** Machine Learning · Deep Learning · Data Structures & Algorithms · Web Development · Database Management · Software Engineering
+<sub><b><a href="https://vipinofficial.github.io/">Open the live scene →</a></b></sub>
+
+</td>
+<td width="54%" valign="middle">
+
+GitHub strips `<script>`, `<canvas>` and `<iframe>` from READMEs, so the loop on the left is a
+pre-rendered low-poly render — the **DevFrogs** mascot, built from a subdivided icosahedron with flat shading.
+
+Click it and the real thing opens: a **Three.js scene on GitHub Pages** you can drag, orbit and zoom —
+the same isometric block city from the banner above, rendered in WebGL with the frog floating over it.
+
+`Three.js` `WebGL` `Procedural geometry` `GitHub Pages`
 
 </td>
 </tr>
 </table>
 
----
-
-## 🛠️ Tech Stack
+## Contribution graph, in 3D
 
 <div align="center">
 
-**Languages**
-<br>
-<img src="https://skillicons.dev/icons?i=python,js,cpp,c" height="45"/>
-
-**Frontend**
-<br>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,css,html" height="45"/>
-
-**Backend**
-<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="45"/>
-
-**AI / ML**
-<br>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" height="45"/>
-`LangGraph` `NLP` `Streamlit` `Scikit-learn` `NumPy` `Pandas`
-
-**Database & Cloud**
-<br>
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,gcp,docker,kubernetes" height="45"/>
-
-**Tools**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" height="45"/>
+<!-- Generated daily by .github/workflows/profile-3d.yml
+     Other palettes written to the same folder: profile-night-view.svg,
+     profile-season-animate.svg, profile-gitblock.svg -->
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="100%">
 
 </div>
 
----
-
-## 🔬 Featured Work & Research
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📄 PestReKNet-X — Research Paper
-<img src="https://img.shields.io/badge/Published-Royal_Society_Open_Science-success?style=flat-square"/>
-<img src="https://img.shields.io/badge/Accuracy-94%25-blue?style=flat-square"/>
+### PestReKNet-X
+<img src="https://img.shields.io/badge/Royal_Society_Open_Science-published-2DD4A7?style=flat-square" alt="Published"> <img src="https://img.shields.io/badge/accuracy-94%25-7C6CFF?style=flat-square" alt="94% accuracy">
 
-Explainable-AI crop pest & disease detection model integrating **Grad-CAM, LIME, and a custom KAN layer** for sustainable agriculture.
+Explainable-AI model for crop pest and disease detection, combining **Grad-CAM**, **LIME** and a custom
+**KAN layer** so agronomists can see *why* a prediction was made, not just what it predicted.
 
 `Explainable AI` `CNN` `TensorFlow` `Grad-CAM` `LIME`
 
-📄 **[Read the paper →](https://royalsocietypublishing.org/rsos/article/12/12/250336/364058/PestReKNet-X-integrating-explainable-artificial)**
+**[Read the paper →](https://royalsocietypublishing.org/rsos/article/12/12/250336/364058/PestReKNet-X-integrating-explainable-artificial)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🐸 DevFrogs — Agentic AI Product Suite
-<img src="https://img.shields.io/badge/Status-Building-brightgreen?style=flat-square"/>
+### DevFrogs
+<img src="https://img.shields.io/badge/status-building-7C6CFF?style=flat-square" alt="Building">
 
-Multi-product platform spanning **Project, Employee & School** suites and **Work, Studio, Meet, Learn, Play** divisions, unified by a shared Hub SSO layer — architected end-to-end.
+Multi-product agentic-AI and SaaS platform: commercial suites (**Project, Employee, School**) and product
+divisions (**Work, Studio, Meet, Learn, Play**), unified behind a shared Hub SSO layer. Architected end to end.
 
-`Agentic AI` `System Design` `Full-Stack` `SaaS`
+`Agentic AI` `System Design` `Multi-Tenant` `MERN`
 
-🌐 **[Visit DevFrogs →](https://devfrogs.com)**
+**[devfrogs.com →](https://devfrogs.com)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Customer Support Bot — LangGraph
-<img src="https://img.shields.io/badge/Efficiency-↑60%25-green?style=flat-square"/>
+### Airline Support Bot
+<img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square" alt="LangGraph">
 
-Intelligent airline customer-support automation using **NLP** and graph-based multi-step conversation workflows.
+Customer-support automation built on graph-based multi-step conversation workflows — handles
+branching intents instead of collapsing everything into one prompt.
 
 `LangGraph` `NLP` `FastAPI` `Streamlit`
 
-💻 **[GitHub Repository →](https://github.com/Vipinofficial/Customer_Support_Bot)**
+**[Repository →](https://github.com/Vipinofficial/Customer_Support_Bot)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🎭 Bollywood Celebrity Face Recognition
-<img src="https://img.shields.io/badge/Accuracy-89%25-blue?style=flat-square"/>
+### Bollywood Face Match
+<img src="https://img.shields.io/badge/accuracy-89%25-7C6CFF?style=flat-square" alt="89% accuracy">
 
-Real-time facial recognition system built with **CNNs and OpenCV** for celebrity identification at scale.
+Real-time facial recognition over a celebrity dataset — CNN embeddings with OpenCV capture,
+matching against the nearest known face.
 
 `CNN` `OpenCV` `TensorFlow`
 
-💻 **[GitHub Repository →](https://github.com/Vipinofficial/bollywood-face-match)**
+**[Repository →](https://github.com/Vipinofficial/bollywood-face-match)**
 
 </td>
 </tr>
 </table>
 
----
+## Experience
 
-## 📊 GitHub Analytics
+**ML & Software Engineer — TeachToTech** · Dec 2025 – Present · *Ghaziabad*
+Instructor-led training in Python, ML and software engineering. Designed the curriculum spanning Python, DSA,
+OOP, ML algorithms, data analysis and model deployment; mentor through code review, assessments and interview prep.
 
-<div align="center">
+**SDE & Python Trainer — TeachToTech** · Aug 2025 – Dec 2025 · *RKGIT, Ghaziabad*
+Trained **2 batches of 60 students each** in Python, C and programming fundamentals. Built the course materials,
+assignments and projects they worked through.
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=vipinofficial&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=ffffff&include_all_commits=true&count_private=true"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinofficial&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=ffffff&langs_count=8"/>
+**AI Intern — Prodigal AI** · Sep 2024 – Dec 2024 · *Delhi*
+Built a Streamlit platform for managing YouTube and Reddit content. Automation removed **~70% of the manual
+workflow steps**, and the REST API layer cut a 5-hour task down to **2 hours**. Cross-platform publishing added **+20%**
+distribution speed.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vipinofficial&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF&sideLabels=6C63FF&dates=ffffff" alt="GitHub Streak"/>
+**Software Engineer Intern — IBM** · Jul 2024 – Aug 2024 · *Remote*
+React.js frontend for an internal chatbot serving **50+ daily users**. Lazy loading took load time from
+**8s to 4.8s**. Shipped into **3 production releases** inside an 8-person Agile team.
 
-<img src="https://leetcard.jacoblin.cool/vipinkumarsoni?theme=dark&font=Nunito&ext=contest" alt="LeetCode Stats"/>
+<details>
+<summary><b>Earlier</b></summary>
 
-<img src="https://github-profile-trophy.vercel.app/?username=vipinofficial&theme=tokyonight&no-frame=true&margin-w=4&column=7" alt="GitHub Trophies"/>
+<br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vipinofficial&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FFFFFF" alt="Activity Graph"/>
+**Co-Founder — IP Exam** · 2023 – Present
+Product and technical strategy for a white-label, multi-tenant online examination platform.
 
-<!-- Animated contribution snake — add via the snake-runner GitHub Action for a live-updating animation -->
-<img src="https://raw.githubusercontent.com/vipinofficial/vipinofficial/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+**Co-Founder — DevFrogs** · 2020 – Present · *Delhi*
+Product strategy, system architecture and full-stack build across the whole platform.
 
-</div>
+**Web Designer — Xero Technologies** · Dec 2020 – Feb 2021 · *Delhi*
+Responsive landing pages in HTML, CSS and JavaScript; improved site load speed by **30%**.
 
----
+</details>
 
-## 🏅 Certifications & Honors
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%"><b>Google AI Essentials</b><br><img src="https://img.shields.io/badge/Certified-success?style=flat-square"/></td>
-<td align="center" width="25%"><b>Prompt Design in Vertex AI</b><br><img src="https://img.shields.io/badge/Skill_Badge-success?style=flat-square"/></td>
-<td align="center" width="25%"><b>IBM AI Fundamentals</b><br><img src="https://img.shields.io/badge/Certified-success?style=flat-square"/></td>
-<td align="center" width="25%"><b>Web Development Fundamentals</b><br><img src="https://img.shields.io/badge/Certified-success?style=flat-square"/></td>
-</tr>
-</table>
-
-**LinkedIn Honors:** Collaborator · Endeavourer · Motivator · Sojourner · Hat Trick
-
-</div>
-
----
-
-## 📈 Impact at a Glance
-
-<div align="center">
-<table>
-<tr>
-<td align="center"><h2>120+</h2>Students Trained</td>
-<td align="center"><h2>↑70%</h2>Dev Speed</td>
-<td align="center"><h2>↑40%</h2>Performance</td>
-<td align="center"><h2>↓70%</h2>Manual Tasks</td>
-<td align="center"><h2>94%</h2>Model Accuracy</td>
-</tr>
-</table>
-</div>
-
----
-
-## 💬 Ask Me About
-
-`Machine Learning Engineering` · `LLM & Agentic AI Systems` · `MERN Stack Development` · `Technical Training & Curriculum Design` · `FastAPI & Backend Architecture` · `Prompt Engineering`
-
-## 🌱 Currently Exploring
-
-Agentic AI architectures (MoE, MLA, hybrid attention) · ML model deployment at scale · Cloud architecture (GCP/AWS) · Microservices patterns
-
----
-
-## 📞 Let's Connect
+## Stack
 
 <div align="center">
 
-<a href="https://vipin-developer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-6C63FF?style=for-the-badge"/></a>
-<a href="mailto:vipinkumarsoni24@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/vipinkumarsoniofficial"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/vipinofficial"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/vipinkumarsoni"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://kaggle.com/vipin068"><img src="https://img.shields.io/badge/Kaggle-Datasets-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<img src="https://skillicons.dev/icons?i=python,js,cpp,react,nodejs,express,fastapi,mongodb&theme=dark" height="42" alt="Python, JavaScript, C++, React, Node.js, Express, FastAPI, MongoDB">
+<br>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,docker,kubernetes,firebase,gcp,git&theme=dark" height="42" alt="TensorFlow, PyTorch, OpenCV, Docker, Kubernetes, Firebase, GCP, Git">
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Status-Available_for_Work-success?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Remote-Preferred-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Freelance-Open-orange?style=for-the-badge"/>
+<sub>
+<b>ML</b> LangGraph · NLP · Scikit-learn · NumPy · Pandas · Streamlit &nbsp;&nbsp;|&nbsp;&nbsp;
+<b>Frontend</b> Tailwind · Bootstrap &nbsp;&nbsp;|&nbsp;&nbsp;
+<b>Practice</b> REST API design · CI/CD · Linux
+</sub>
 
 </div>
+
+## Activity
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=vipinofficial&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C6CFF&icon_color=2DD4A7&text_color=C3CAE6&include_all_commits=true&count_private=true" alt="GitHub stats">
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinofficial&layout=compact&hide_border=true&bg_color=0D1117&title_color=7C6CFF&text_color=C3CAE6&langs_count=8" alt="Top languages">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/vipinofficial/vipinofficial/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vipinofficial/vipinofficial/output/github-contribution-grid-snake-light.svg">
+  <img src="https://raw.githubusercontent.com/vipinofficial/vipinofficial/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
+</picture>
+
+<details>
+<summary><sub><b>More stats</b></sub></summary>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vipinofficial&hide_border=true&background=0D1117&ring=7C6CFF&fire=2DD4A7&currStreakLabel=7C6CFF&sideLabels=C3CAE6&dates=C3CAE6" alt="Streak">
+<br>
+<img src="https://leetcard.jacoblin.cool/vipinkumarsoni?theme=dark&font=Nunito&ext=contest" alt="LeetCode">
+<br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vipinofficial&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7C6CFF&line=2DD4A7&point=FFFFFF" alt="Activity graph">
+
+</details>
+
+</div>
+
+## Certifications
+
+Google AI Essentials · Prompt Design in Vertex AI · IBM AI Fundamentals · Web Development Fundamentals ·
+UI/UX Design Specialization (CalArts) · Google Project Management · Google Data Analytics
+
+<br>
 
 ---
 
 <div align="center">
 
-*"Building intelligent solutions that combine elegant code with powerful AI."*
+**Open to Machine Learning Engineer roles — remote preferred, freelance welcome.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=70"/>
+<a href="mailto:vipinkumarsoni24@gmail.com">vipinkumarsoni24@gmail.com</a>
+&nbsp;·&nbsp;
+<a href="https://vipin-developer-portfolio.vercel.app/">Portfolio</a>
+&nbsp;·&nbsp;
+<a href="https://linkedin.com/in/vipinkumarsoniofficial">LinkedIn</a>
 
-<sub>💜 Crafted by <a href="https://vipin-developer-portfolio.vercel.app/">Vipin Kumar Soni</a> · <a href="https://github.com/vipinofficial">@vipinofficial</a></sub>
+<br><br>
+
+<sub><img src="https://komarev.com/ghpvc/?username=vipinofficial&label=profile+views&color=0D1117&style=flat-square" alt="Profile views"></sub>
 
 </div>
